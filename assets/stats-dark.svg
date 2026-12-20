@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="252" viewBox="0 0 840 252" fill="none" role="img" aria-label="GitHub Stats — MrTobar04">
+  <rect width="840" height="252" rx="12" fill="#0B1B2B"/>
+  <rect x="0.5" y="0.5" width="839" height="251" rx="11.5" stroke="#1E3A52"/>
+
+  <!-- Left panel: Contributions -->
+  <text x="44" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="0.08em" fill="#D4AF6A">CONTRIBUTIONS (LAST 12M)</text>
+  <text x="44" y="88" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="40" font-weight="600" fill="#F8F7F4">1,457</text>
+  <text x="44" y="114" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#A3B1BF">Public 412  ·  Private 1,045</text>
+
+  <rect x="44" y="128" width="330" height="8" rx="4" fill="#1E3A52"/>
+  <rect x="44" y="128" width="93" height="8" rx="4" fill="#D4AF6A"/>
+
+  <!-- Secondary metrics -->
+  <rect x="44" y="156" width="102" height="60" rx="8" fill="#13293D" stroke="#1E3A52"/>
+  <text x="60" y="182" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="600" fill="#F8F7F4">348</text>
+  <text x="60" y="202" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#A3B1BF">Commits</text>
+
+  <rect x="158" y="156" width="102" height="60" rx="8" fill="#13293D" stroke="#1E3A52"/>
+  <text x="174" y="182" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="600" fill="#F8F7F4">57</text>
+  <text x="174" y="202" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#A3B1BF">Pull Requests</text>
+
+  <rect x="272" y="156" width="102" height="60" rx="8" fill="#13293D" stroke="#1E3A52"/>
+  <text x="288" y="182" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="600" fill="#F8F7F4">36</text>
+  <text x="288" y="202" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#A3B1BF">Repos</text>
+
+  <!-- Vertical divider -->
+  <line x1="416" y1="36" x2="416" y2="216" stroke="#1E3A52" stroke-width="1"/>
+
+  <!-- Right panel: Languages -->
+  <text x="452" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="0.08em" fill="#D4AF6A">TOP LANGUAGES</text>
+  <text x="452" y="92" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#F8F7F4">Python</text>
+  <text x="796" y="92" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#A3B1BF">46.9%</text>
+  <rect x="452" y="100" width="344" height="6" rx="3" fill="#1E3A52"/>
+  <rect x="452" y="100" width="162" height="6" rx="3" fill="#D4AF6A"/>
+  <text x="452" y="126" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#F8F7F4">JavaScript</text>
+  <text x="796" y="126" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#A3B1BF">22.1%</text>
+  <rect x="452" y="134" width="344" height="6" rx="3" fill="#1E3A52"/>
+  <rect x="452" y="134" width="76" height="6" rx="3" fill="#5B9CE6"/>
+  <text x="452" y="160" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#F8F7F4">HTML</text>
+  <text x="796" y="160" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#A3B1BF">10.1%</text>
+  <rect x="452" y="168" width="344" height="6" rx="3" fill="#1E3A52"/>
+  <rect x="452" y="168" width="34" height="6" rx="3" fill="#5B9CE6"/>
+  <text x="452" y="194" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#F8F7F4">TypeScript</text>
+  <text x="796" y="194" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#A3B1BF">5.1%</text>
+  <rect x="452" y="202" width="344" height="6" rx="3" fill="#1E3A52"/>
+  <rect x="452" y="202" width="17" height="6" rx="3" fill="#5B9CE6"/>
+
+  <text x="796" y="232" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#A3B1BF">Updated 2026-12-20 UTC</text>
+</svg>
